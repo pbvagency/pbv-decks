@@ -5,6 +5,7 @@
   "intro": "Tout ce que je vous ai partagé, au même endroit. Gardez cette page: chaque nouveau bilan y apparaît dès qu’il est prêt.",
   "documents": [
     {"slug": "ads-seminaires-aout-novembre-2026", "title": "Bilan des ads séminaires, août à novembre 2026", "gate_h1": "Bilan des ads <em>séminaires</em>", "meta": "Séminaires et privatisation &middot; partagé en décembre 2026"},
-    {"slug": "ads-juillet-aout-2026", "title": "Bilan des ads La Table, juillet à septembre 2026", "gate_h1": "Bilan des ads <em>La Table</em>", "meta": "La Table de Chivrageon &middot; mis à jour en décembre 2026"}
+    {"slug": "ads-la-table-septembre-2026", "title": "Bilan des ads La Table, septembre 2026", "gate_h1": "Bilan des ads <em>La Table</em>", "meta": "La Table de Chivrageon, fin de saison &middot; partagé en décembre 2026"},
+    {"slug": "ads-juillet-aout-2026", "title": "Bilan des ads, juillet et août 2026", "gate_h1": "Bilan des <em>ads</em>", "meta": "La Table de Chivrageon &middot; partagé en septembre 2026"}
   ]
 }
